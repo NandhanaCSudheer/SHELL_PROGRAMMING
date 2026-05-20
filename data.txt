@@ -1,0 +1,18 @@
+Command	          Purpose
+grep	          Search pattern
+sed	              Replace/edit text
+awk            	  Text processing
+tr	              Character translation
+wc	              Count lines/words/chars
+head	          First lines
+tail	          Last lines
+sort	          Sort contents
+uniq	          Remove duplicates
+cut	              Extract columns
+ps	              Process status
+top	              Running processes
+kill	          Terminate process
+chmod	          Change permissions
+who	              Logged users
+cal	              Calendar
+date	          Current date/time

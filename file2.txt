@@ -1,0 +1,4 @@
+hi
+A linux shell is a command line interpreter and typical operations perforemed by linux shell scripts includes fle manipulation, program execution and printing text.
+linux shell
+linux linux shell
